@@ -26,3 +26,16 @@
 | Article | Summary | Updated |
 |---------|---------|---------|
 | [网文平台数据运营指南](market/platform-data-guide.md) | 番茄算法机制（14天周期/评分/鲇鱼效应）、起点4轮PK制、核心数据指标解读、行业数据 | 2026-04-08 |
+
+## baihong
+
+《白虹谷外门》项目内设定与写作口径。
+
+| Article | Summary | Updated |
+|---------|---------|---------|
+| [主角成长逻辑](baihong/protagonist-growth-logic.md) | 万理全的成长底层逻辑：普通面板、强判断、高悟性与高质量借意如何共同驱动上升 | 2026-04-09 |
+| [白虹谷筛选体系](baihong/baihonggu-screening-system.md) | 白虹谷如何通过试炼堂、任务堂、剑瀑崖和分阶段标准持续筛选真正的剑道苗子 | 2026-04-09 |
+| [第一卷高频正文口径](baihong/first-volume-high-frequency-rules.md) | 第一卷当前最该常驻的正文规则，包括阶段目标、力量口径、外门生态与秘境前重心 | 2026-04-09 |
+| [青莲线当前状态](baihong/qinglian-line-current-state.md) | 青莲剑意（残）的准确定位、当前阶段、收益边界与后续升级路径 | 2026-04-09 |
+| [名剑体系总览](baihong/famous-sword-system.md) | 名剑的铁律、剑主作为“续写者”的五阶关系、不同名剑偏好的剑主类型、各层判断口径与反噬表现，以及青莲线在整个名剑体系中的位置 | 2026-04-09 |
+| [第一卷到第二卷节奏切换](baihong/volume-one-to-two-transition.md) | 从第一卷高压求生转向第二卷中压发育的节奏设计与剧情兑现原则 | 2026-04-09 |
